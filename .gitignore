@@ -1,0 +1,25 @@
+# Python environment and bytecode
+/.venv/
+__pycache__/
+*.py[cod]
+
+# Local artwork, reports, and track lists
+/.artwork-cache/
+/artwork-reports/
+/artwork_matches.*
+/pilot_matches.*
+/prototype_live_pilot.*
+/failed_flacs.txt
+/new_album_flacs.txt
+*.json.lock
+*.log
+*.flac
+
+# Local handoff and settings
+/CODEX_HANDOFF.md
+/album_art_codex_handoff.zip
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
